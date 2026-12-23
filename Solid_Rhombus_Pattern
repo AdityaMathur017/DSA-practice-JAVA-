@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+class Main {
+
+    public static void main(String[] args) {
+       //solid rhombus pattern
+       Scanner sc = new Scanner(System.in);
+
+       System.out.println("Enter number of rows: ");
+       int a = sc.nextInt();
+
+       System.out.println("Enter number of columns: ");
+       int b = sc.nextInt();
+
+       for(int row = 1; row <= a; row++){
+          for(int spaces = 1; spaces <= a-row; spaces++){
+             System.out.print(" ");
+          }
+
+          for(int col = 1; col <= b; col++){
+             System.out.print("*");
+          }
+
+          System.out.println();
+       }
+    }
+}
