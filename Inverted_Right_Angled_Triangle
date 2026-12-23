@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+class Main {
+
+    public static void main(String[] args) {
+       //inverted right angle triangle pattern
+       Scanner sc = new Scanner(System.in);
+
+       System.out.println("Enter number of rows: ");
+       int a = sc.nextInt();
+
+       for(int rows = a; rows >= 1; rows--){
+          for(int col = 1; col <= rows; col++){
+             System.out.print("*");
+          }
+          System.out.println();
+       }
+    }
+}
